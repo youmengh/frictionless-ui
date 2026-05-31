@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/vite-env.d.ts","./src/components/budgetgate.tsx","./src/components/processbar.tsx","./src/components/results.tsx","./src/components/stocksearch.tsx","./src/components/universelist.tsx","./src/components/ui.tsx","./src/utils/format.ts"],"errors":true,"version":"5.9.3"}
